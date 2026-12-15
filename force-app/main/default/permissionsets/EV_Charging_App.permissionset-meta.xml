@@ -10,7 +10,6 @@
     <fieldPermissions><field>Charging_Station__c.City__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <fieldPermissions><field>Charging_Station__c.Connector_Type__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <fieldPermissions><field>Charging_Station__c.Price_per_kWh__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
-    <fieldPermissions><field>Charging_Station__c.Status__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <objectPermissions><object>Charging_Session__c</object><allowRead>true</allowRead><allowCreate>true</allowCreate><allowEdit>true</allowEdit><allowDelete>true</allowDelete><viewAllRecords>false</viewAllRecords><modifyAllRecords>false</modifyAllRecords></objectPermissions>
     <objectPermissions><object>Charging_Station__c</object><allowRead>true</allowRead><allowCreate>true</allowCreate><allowEdit>true</allowEdit><allowDelete>true</allowDelete><viewAllRecords>false</viewAllRecords><modifyAllRecords>false</modifyAllRecords></objectPermissions>
 </PermissionSet>
