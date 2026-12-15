@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="Find a Charging Station" icon-name="standard:location">
+        <div class="slds-p-horizontal_medium">
+            <lightning-input type="search" label="City" onchange={handleCityChange}></lightning-input>
+
+            <template lwc:if={error}>
+                <p class="slds-text-color_error slds-m-top_small">Could not load stations.</p>
+            </template>
+
+            <lightning-datatable
+                class="slds-m-top_small"
+                key-field="Id"
+                data={stations}
+                columns={columns}
+                max-row-selection="1"
+                onrowselection={handleRowSelection}
+            ></lightning-datatable>
+
+            <div class="slds-grid slds-gutters slds-m-top_medium">
+                <div class="slds-col">
+                    <lightning-input type="datetime" label="Start Time" onchange={handleStartChange}></lightning-input>
+                </div>
+                <div class="slds-col">
+                    <lightning-input type="datetime" label="End Time" onchange={handleEndChange}></lightning-input>
+                </div>
+            </div>
+
+            <lightning-button
+                class="slds-m-top_medium"
+                variant="brand"
+                label="Book Slot"
+                onclick={handleBook}
+                disabled={bookDisabled}
+            ></lightning-button>
+        </div>
+    </lightning-card>
+</template>

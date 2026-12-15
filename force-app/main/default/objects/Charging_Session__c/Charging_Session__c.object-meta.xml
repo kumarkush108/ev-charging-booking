@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Charging Session</label>
+    <pluralLabel>Charging Sessions</pluralLabel>
+    <description>A booking of a charging station for a time slot.</description>
+    <nameField><label>Session Number</label><type>AutoNumber</type><displayFormat>CS-{0000}</displayFormat></nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+</CustomObject>
