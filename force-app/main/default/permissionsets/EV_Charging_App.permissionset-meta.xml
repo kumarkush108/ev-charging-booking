@@ -3,6 +3,7 @@
     <label>EV Charging App</label>
     <description>Create, read and edit Charging Stations and Charging Sessions.</description>
     <hasActivationRequired>false</hasActivationRequired>
+    <tabSettings><tab>EV_Charging_Booking</tab><visibility>Visible</visibility></tabSettings>
     <classAccesses><apexClass>ChargingStationController</apexClass><enabled>true</enabled></classAccesses>
     <fieldPermissions><field>Charging_Session__c.Driver__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
     <fieldPermissions><field>Charging_Session__c.Status__c</field><readable>true</readable><editable>true</editable></fieldPermissions>

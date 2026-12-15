@@ -88,7 +88,11 @@ sf org assign permset --name EV_Charging_App --target-org ev-dev
 sf apex run test --class-names ChargingSessionTest --result-format human --code-coverage --target-org ev-dev
 ```
 
-Then add **Charging Station Finder** to a Lightning page in Lightning App Builder.
+Load sample stations, then open the **EV Charging Booking** tab from the App Launcher:
+
+```bash
+sf apex run --file scripts/sample-data.apex --target-org ev-dev
+```
 
 ## Ideas for next steps
 
